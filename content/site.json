@@ -1,0 +1,38 @@
+{
+  "name": "원룸 리빙 노트",
+  "nameEn": "ONEROOM LIVING NOTE",
+  "tagline": "좁은 원룸에서도 살기 좋게, 자취 살림의 기준",
+  "description": "원룸·자취 생활용품을 고르고 쓰고 관리하는 방법을 정리하는 매거진 블로그입니다. 제휴 링크가 없는 순수 정보성 글과, 대가성 문구를 표시한 제휴 글을 구분해 발행합니다.",
+  "base_url": "https://dbsdudwns3501.github.io/oneroom-living-note",
+  "custom_domain": "blog.ctrd.co.kr",
+  "language": "ko-KR",
+  "locale": "ko_KR",
+  "author": "원룸 리빙 노트",
+  "categories": [
+    {
+      "slug": "cleaning",
+      "name": "원룸 청소",
+      "desc": "결로·곰팡이부터 주방·욕실 청소까지, 작은 방을 오래 깨끗하게 유지하는 관리법."
+    },
+    {
+      "slug": "laundry",
+      "name": "빨래·건조",
+      "desc": "실내 건조, 세탁 주기, 겨울 빨래 냄새처럼 좁은 원룸에서 특히 어려운 빨래 문제."
+    },
+    {
+      "slug": "storage",
+      "name": "수납·공간 활용",
+      "desc": "벽·문·틈새까지, 좁은 원룸의 공간을 늘리는 수납 아이디어와 기준."
+    },
+    {
+      "slug": "appliances",
+      "name": "소형가전",
+      "desc": "원룸에 실제로 들어가는 크기와 전기요금, 관리 주기까지 따져 보는 소형가전."
+    },
+    {
+      "slug": "compare",
+      "name": "구매 전 비교",
+      "desc": "비슷해 보이는 제품과 방식의 차이를 스펙과 사용 조건으로 비교."
+    }
+  ]
+}

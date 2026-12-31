@@ -1,0 +1,4 @@
+# 로컬 미리보기 캡처 (저장소에는 올리지 않음)
+preview_*.png
+__pycache__/
+.DS_Store
